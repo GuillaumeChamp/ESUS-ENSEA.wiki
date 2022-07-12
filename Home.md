@@ -1,7 +1,7 @@
 # Welcome to the ESUS-ENSEA wiki!
  
 In this wiki you will find a guide to explain how to modify the content.
-This wiki explain only the non-code part of the program, some features can't be changed (for explain the name of path, the filed of forms ...).
+This wiki explain only the non-code part of the program, some features can't be changed (for explain the name of path, the field of forms ...).
 
 This wiki is intended to be read by administrator of the app
 
